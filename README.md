@@ -75,7 +75,6 @@ Tools for transforming data into OMOP CDM:
 - [DataQualityDashboard](https://github.com/OHDSI/DataQualityDashboard) - Data quality assessment reports
 - [dqd-container](https://github.com/AndyRae/dqd-image) - DQD in a Nightly Container
 - [ACHILLES](https://github.com/OHDSI/Achilles) - Data quality assessment and characterization
-- [Data-Quality-Analysis](https://github.com/PEDSnet/Data-Quality-Analysis) - Data assessment tool
 - [CdmInspection](https://github.com/EHDEN/CdmInspection) - R Quality control
 - [fastssv](https://github.com/fastomop/fastssv) - Static semantic validator for OMOP CDM SQL
 
@@ -83,14 +82,13 @@ Tools for transforming data into OMOP CDM:
 
 - [BlendedICU](https://github.com/USM-CHU-FGuyon/BlendedICU) - ETL for ICU data
 - [Janssen CDM](https://ohdsi.github.io/ETL-LambdaBuilder/) - ETL inc. CPRD
-- [MIMIC-OMOP](https://github.com/MIT-LCP/mimic-omop) - MIMIC-III ETL
 - [Eos](https://github.com/SevKohler/Eos) - openEHR ETL
-- [IMI_SOPHIA_DMS_OMOP](https://github.com/MaastrichtU-BISS/IMI_SOPHIA_DMS_OMOP) - Maastricht ETL
 - [ETL-Synthea](https://github.com/OHDSI/ETL-Synthea) - Synthea to OMOP ETL
 - [FinnGen/ETL](https://github.com/FINNGEN/ETL) - FinnGen ETL
 - [mimic-iv-dbt](https://github.com/saywurdson/mimic-iv-dbt) - MIMIC-IV to CDM 5.4 with DuckDB and dbt
 - [dbt_mimic_omop](https://github.com/CogStack/dbt_mimic_omop) - MIMIC-IV and MIMIC-IV-Note to OMOP CDM with dbt
 - [OHDSI MIMIC](https://github.com/OHDSI/MIMIC) - MIMIC-IV ETL
+- [sweep-omop-etl](https://github.com/Uppsala-Monitoring-Centre/sweep-omop-etl) - Swedish national register data to OMOP CDM
 
 ### 📊 Analytics & Research
 
@@ -123,6 +121,7 @@ Tools for analyzing and visualizing OMOP data:
 - [DrugUtilisation](https://github.com/darwin-eu/DrugUtilisation) - Drug utilisation studies
 - [CohortCharacteristics](https://github.com/darwin-eu/CohortCharacteristics) - Summarise and compare cohort characteristics
 - [visOmopResults](https://github.com/darwin-eu/visOmopResults) - Tables and plots for OMOP study results
+- [StudyStudio](https://github.com/OHDSI/StudyStudio) - Offline, browser-only workspace to distribute, check, and verify Strategus network studies
 - [PSDL](https://github.com/Chesterguan/PSDL) - Portable language for clinical scenario and cohort definitions
 - [omopy](https://github.com/fastomop/omopy) - Python reimplementation of the DARWIN EU R packages
 - [SelfControlledCaseSeries](https://github.com/OHDSI/SelfControlledCaseSeries) - Self-controlled case series analyses
@@ -162,7 +161,6 @@ Developer tools and infrastructure components:
 - [omock](https://github.com/OHDSI/omock) - Generate mock OMOP CDM data
 - [OHDSIonAzure](https://github.com/microsoft/OHDSIonAzure) - Deploy OHDSI on Azure
 - [Broadsea](https://github.com/OHDSI/Broadsea) - Deploys the core OHDSI stack
-- [sqlalchemy_omopcdm](https://github.com/edencehealth/sqlalchemy_omopcdm) - SQLAlchemy models for OMOP CDM
 - [omop-cdm](https://github.com/databricks-industry-solutions/omop-cdm) - Databricks 5.3 CDM
 - [dzd-omop-cdm-python-models](https://github.com/DZD-eV-Diabetes-Research/dzd-omop-cdm-python-models) - Python data class lib for OMOP CDM
 - [OMOPCommonDataModel.jl](https://github.com/JuliaHealth/OMOPCommonDataModel.jl) - Julia implementation of the OMOP CDM
@@ -173,7 +171,7 @@ Developer tools and infrastructure components:
 - [GIS](https://github.com/OHDSI/GIS) - Geospatial and exposome data in the CDM
 - [gaiaDB](https://github.com/OHDSI/gaiaDB) - Staging database and transformation recipes for place-based datasets
 - [omop-alchemy](https://github.com/AustralianCancerDataNetwork/omop-alchemy) - SQLAlchemy models for OMOP CDM
-- [promop](https://github.com/healthkey-ai/promop) - Django models for OMOP CDM and the oncology extension
+- [promop](https://github.com/phrame-org/promop) - Django models for OMOP CDM and the oncology extension
 - [DuckCDM](https://github.com/vitaldb/duckcdm) - DuckDB OMOP engine with SqlRender, Circe, Achilles and an ATLAS 3.0-compatible WebAPI in pure Python
 
 
@@ -182,7 +180,7 @@ Developer tools and infrastructure components:
 - [Vocabulary-v5.0](https://github.com/OHDSI/Vocabulary-v5.0) - Build/releases of vocabularies
 - [Athena](https://github.com/OHDSI/Athena) - Web application for distributing vocabularies
 - [Hecate](https://github.com/OHDSI/Hecate) - Semantic search engine for OHDSI vocabularies
-- [CVB](https://github.com/TuftsCTSI/CVB) - Custom vocabulary builder
+- [CVB](https://github.com/OHDSI/CustomVocabularyBuilder) - Custom vocabulary builder
 - [omophub-python](https://github.com/OMOPHub/omophub-python) - Python SDK for the OMOPHub vocabulary API
 - [omophub-R](https://github.com/OMOPHub/omophub-R) - R SDK for the OMOPHub vocabulary API
 - [omophub-node](https://github.com/OMOPHub/omophub-node) - Node.js SDK for the OMOPHub vocabulary API
